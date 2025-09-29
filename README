@@ -1,0 +1,80 @@
+Vitality Mobile (Expo)
+
+Your home-care companion app, built with Expo & React Native.
+
+📦 Direct Download
+
+Android (.apk) → [Download latest build](https://expo.dev/accounts/sohamumap2004/projects/vitality-mobile/builds/3c281065-f3bb-4d9f-94f9-665f0214267f)
+* iOS → Use TestFlight (direct .ipa installs are not supported). If you need TestFlight access, please open an issue.
+
+> ⚠️ This link is hosted on **expo.dev**. You may be asked to sign in with an Expo account before downloading, depending on the build’s visibility.
+
+---
+
+📱 How to Install (Android)
+
+Method A — Install directly on your phone
+
+1. Open the Download link on your Android device.
+2. Tap Download APK → when complete, tap Open.
+3. If prompted “Install blocked/Unknown app”:
+
+   * Tap Settings → enable Allow from this source → go back and Install.
+4. If Play Protect warns you, choose Install anyway (you can verify the publisher is you).
+
+### Method B — Install via computer
+
+1. Open the Download link on your computer and save the `.apk`.
+2. Transfer the file to your phone (USB, AirDroid, Drive, etc.).
+3. On your phone, locate the file (e.g., Downloads) and Install.
+
+> Tip: If you see **“App not installed”**, uninstall any older “Vitality” APK first, then retry.
+
+---
+
+🧪 Trying the app with Expo Go (optional, for devs)
+
+If this build is configured for **Expo Go** preview:
+
+1. Install Expo Go from the Play Store/App Store.
+2. Open the Download link and choose Open in Expo Go (or scan the QR if shown).
+3. The app will load inside Expo Go (no APK install needed).
+
+> If the build is a standalone APK, use the steps in How to Install instead.
+
+---
+
+🔐 Permissions Used
+
+* Camera / Photos: for profile images & proofs (if enabled).
+* Location (optional): for service availability and mapping.
+* Network: to fetch and sync data.
+
+> Exact prompts depend on your device and the features you access in-app.
+
+---
+
+🆔 Build Info (replace these when you publish)
+
+* Version: `v1.0.0`
+* Android Package: `com.vitality.homecare`
+* Built with: Expo / EAS Build
+* Release date: `YYYY-MM-DD`
+
+---
+
+🛠 Troubleshooting
+
+* “Install blocked” → Enable *Install unknown apps* for your browser/File Manager.
+* “App not installed” → Uninstall older Vitality app or clear **Package Installer** cache.
+* Play Protect warning → Choose **Install anyway** (your own signed build).
+* Expo sign-in required → Create/Sign in to a free Expo account to access the page.
+* Parse error → Re-download; ensure your device’s Android version meets the build’s minSdk.
+
+If you’re stuck, open a GitHub issue with:
+
+* Device model & Android version
+* What you tapped/clicked
+* Screenshot of the error
+
+
